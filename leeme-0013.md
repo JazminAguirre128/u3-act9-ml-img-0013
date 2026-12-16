@@ -1,12 +1,10 @@
 ## UIII Act 9 Aprendizaje semisupervisado y autosupervisado
 ## Meredith Aguirre NC = 0013
-## Resumen de etiquetas iniciales
+## Resumen de etiquetas
 ![alt text](image-1.png)
-## Resultado Tras El Auto
+## Resultado tras el auto
 ![alt text](image-2.png)
-## Ejemplos De Fraude
+## Ejemplo de fraudes
 ![alt text](image-3.png)
-## Ejemplos De Fraudes
-![alt text](image-4.png)
-## Grafica 1 y 2 De Lo Que El Banco Sabia
+## Grafica 1 y 2 de lo que el banco sabia
 ![alt text](image.png)
